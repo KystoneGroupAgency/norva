@@ -26,7 +26,7 @@
      ---------------------------------------------------------- */
   var EN = {
     "skip": "Skip to content",
-    "nav.demo": "Demo", "nav.how": "How it works", "nav.gov": "Governance", "nav.pulse": "Example",
+    "nav.demo": "Demo", "nav.how": "How it works", "nav.gov": "Governance", "nav.pulse": "Example", "nav.docs": "Docs",
     "cta.demo": "Book a demo", "cta.demo2": "Book a demo", "cta.try": "Try the live demo",
     "hero.tag": "Norva Studio",
     "hero.title": "Dashboards ready in minutes.",
