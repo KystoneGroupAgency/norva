@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Visão geral · Docs do Norva Studio</title>
+<meta name="description" content="Como usar o Norva Studio: perfis de acesso, primeiros passos e o caminho para criar e publicar dashboards." />
+<!-- Documentação para clientes: acessível por link, fora dos buscadores. -->
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#ffffff" />
+<link rel="icon" type="image/png" href="/assets/blue-norva-logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/site.css?v=4" />
+<link rel="stylesheet" href="/docs/docs.css?v=1" />
+<link rel="stylesheet" href="/cookie-consent.css?v=3" />
+</head>
+<body>
+
+<a class="skip" href="#main">Pular para o conteúdo</a>
+
+<header class="nav">
+  <div class="rail nav-in">
+    <span class="logo-docs">
+      <a href="/" class="logo" aria-label="Norva, voltar ao site">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.3 8.2 8.2 2.3-8.2 2.3L12 22.5l-2.3-8.2L1.5 12l8.2-2.3z"/></svg>
+        <span>nor<b>va</b></span>
+      </a>
+      <a href="/docs" class="logo-tag">Docs</a>
+    </span>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="/#como-funciona">Como funciona</a>
+      <a href="/#governanca">Governança</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/docs" aria-current="page">Documentação</a>
+    </nav>
+    <div class="nav-end">
+      <a href="mailto:hello@norva.cloud" class="btn btn-primary btn-sm">Falar com o suporte</a>
+    </div>
+  </div>
+</header>
+
+<div class="rail docs">
+
+<aside class="docs-side" id="docsSide">
+  <noscript><p class="side-help"><a class="link" href="/docs">Ver todas as páginas</a></p></noscript>
+</aside>
+
+<main class="docs-main" id="main">
+  <header class="doc-head">
+    <p class="mono crumb"><a href="/docs">Docs</a><span aria-hidden="true">/</span><span>Comece aqui</span></p>
+    <h1>Documentação do Norva Studio</h1>
+    <p class="lead">Tudo o que você precisa para entrar no Studio, encontrar os dashboards da sua empresa e, se for analista, criar e publicar os seus.</p>
+  </header>
+
+  <h2 id="o-que-e">O que é o Norva Studio</h2>
+  <p>O Norva Studio é o portal web onde a sua empresa reúne os dashboards. Ele tem a marca da sua empresa, login próprio e regras de acesso definidas por vocês.</p>
+  <p>Analistas criam dashboards descrevendo em português a decisão que precisam apoiar. A IA conecta os dados, sugere indicadores e monta o painel como rascunho. Depois da revisão, o dashboard é publicado no catálogo para quem tem acesso. Relatórios de Power BI que vocês já usam ficam no mesmo catálogo.</p>
+
+  <figure class="yt" data-yt="" data-title="Tour pelo Norva Studio" data-len="3:00">
+    <div class="yt-frame hatch-sm shot-empty"><b>Vídeo · Tour de 3 minutos pelo Studio</b><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span></div>
+    <figcaption>Tour pelo Studio: do login ao dashboard publicado.</figcaption>
+  </figure>
+
+  <h2 id="perfis">Perfis de acesso</h2>
+  <p>Cada pessoa entra no Studio com um perfil. É ele que define o que ela pode fazer. Quem atribui os perfis é o Admin da sua empresa.</p>
+  <div class="doc-meta">
+    <span class="role role-admin">Admin</span>
+    <span class="role role-analista">Analista</span>
+    <span class="role role-usuario">Usuário</span>
+  </div>
+
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Pode…</th><th>Admin</th><th>Analista</th><th>Usuário</th></tr></thead>
+      <tbody>
+        <tr><td>Ver dashboards publicados</td><td class="yes">Sim</td><td class="yes">Sim</td><td class="yes">Sim</td></tr>
+        <tr><td>Conectar fontes de dados</td><td class="yes">Sim</td><td class="yes">Sim</td><td class="no">Não</td></tr>
+        <tr><td>Criar, editar e publicar dashboards</td><td class="yes">Sim</td><td class="yes">Sim</td><td class="no">Não</td></tr>
+        <tr><td>Restaurar versões</td><td class="yes">Sim</td><td class="yes">Sim</td><td class="no">Não</td></tr>
+        <tr><td>Gerenciar usuários, grupos e acessos</td><td class="yes">Sim</td><td class="no">Não</td><td class="no">Não</td></tr>
+        <tr><td>Configurar a marca e ver a auditoria</td><td class="yes">Sim</td><td class="no">Não</td><td class="no">Não</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p><span class="confirm">[CONFIRMAR: matriz de permissões por perfil]</span></p>
+
+  <h2 id="por-onde-comecar">Por onde começar</h2>
+  <p>Escolha o caminho do seu perfil. Todos começam pelo primeiro acesso.</p>
+  <div class="tracks">
+    <a class="track" href="/docs/primeiro-acesso">
+      <span class="role role-usuario">Todos os perfis</span>
+      <h3>Entrar e usar dashboards</h3>
+      <p>Aceite o convite, crie sua senha, encontre os dashboards e use filtros e abas.</p>
+      <span class="go">Primeiro acesso →</span>
+    </a>
+    <a class="track" href="/docs/conectar-dados">
+      <span class="role role-analista">Analista</span>
+      <h3>Criar um dashboard</h3>
+      <p>Conecte os dados, proteja o que é sensível, descreva a decisão, revise e publique.</p>
+      <span class="go">Conectar os dados →</span>
+    </a>
+    <div class="track soon">
+      <span class="role role-admin">Admin</span>
+      <h3>Administrar o Studio</h3>
+      <p>Usuários e grupos, segurança por linha, marca da empresa e auditoria.</p>
+      <span class="go">Em breve. Até lá, fale com o time Norva.</span>
+    </div>
+  </div>
+
+  <h2 id="paginas">Todas as páginas</h2>
+  <ol>
+    <li><a href="/docs/primeiro-acesso">Primeiro acesso</a>: convite, senha e tela inicial.</li>
+    <li><a href="/docs/usar-dashboards">Usar um dashboard</a>: filtros, abas e relatórios de Power BI.</li>
+    <li><a href="/docs/conectar-dados">Conectar os dados</a>: planilhas e bancos de dados.</li>
+    <li><a href="/docs/proteger-colunas">Proteger colunas</a>: o que a IA pode ver.</li>
+    <li><a href="/docs/descrever-decisao">Descrever a decisão</a>: como pedir um bom dashboard.</li>
+    <li><a href="/docs/revisar-publicar">Revisar e publicar</a>: do rascunho ao catálogo.</li>
+    <li><a href="/docs/editar-versoes">Editar e restaurar versões</a>: mudanças depois de publicado.</li>
+  </ol>
+
+  <h2 id="glossario">Glossário</h2>
+  <dl class="gloss">
+    <dt>Catálogo</dt><dd>A lista de dashboards e relatórios que você pode abrir. Cada pessoa vê só o que tem permissão para ver.</dd>
+    <dt>Dashboard</dt><dd>Um painel web com indicadores, gráficos e filtros, criado no Studio a partir de uma fonte de dados.</dd>
+    <dt>Fonte de dados</dt><dd>A planilha (CSV ou Excel) ou o banco (PostgreSQL ou MySQL) de onde o dashboard lê os números.</dd>
+    <dt>Rascunho</dt><dd>A versão de um dashboard que ainda não foi publicada. Só quem cria e revisa consegue ver.</dd>
+    <dt>Versão</dt><dd>Cada publicação gera uma versão numerada (v1, v2…). Versões antigas podem ser restauradas.</dd>
+    <dt>Coluna protegida</dt><dd>Coluna marcada como pessoal ou sigilosa. A IA recebe só o nome e o tipo dela, nunca o conteúdo.</dd>
+    <dt>Segurança por linha</dt><dd>Regra que filtra os dados conforme quem está olhando. Um gerente regional, por exemplo, vê só a região dele.</dd>
+    <dt>Auditoria</dt><dd>O registro de quem criou, mudou, publicou ou restaurou cada dashboard, e quando.</dd>
+  </dl>
+
+  <h2 id="suporte">Suporte</h2>
+  <p>Para dúvidas de uso, escreva para <a href="mailto:hello@norva.cloud">hello@norva.cloud</a>. <span class="confirm">[CONFIRMAR: e-mail e horário de atendimento do suporte]</span></p>
+  <p>Para agilizar, mande junto:</p>
+  <ul>
+    <li>o nome do dashboard ou o link dele;</li>
+    <li>um print da tela;</li>
+    <li>o que você fez e o que esperava que acontecesse.</li>
+  </ul>
+
+  <nav class="pager" id="pager" aria-label="Páginas da documentação"></nav>
+  <div class="doc-foot">
+    <span>Encontrou algo desatualizado? Avise em <a class="link" href="mailto:hello@norva.cloud">hello@norva.cloud</a></span>
+  </div>
+</main>
+
+<aside class="docs-toc" id="docsToc" aria-label="Nesta página">
+  <div class="toc-in">
+    <p class="mono">Nesta página</p>
+    <ul></ul>
+  </div>
+</aside>
+
+</div>
+
+<footer class="foot">
+  <div class="rail foot-in">
+    <div class="foot-brand">
+      <a href="/" class="logo" aria-label="Norva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.3 8.2 8.2 2.3-8.2 2.3L12 22.5l-2.3-8.2L1.5 12l8.2-2.3z"/></svg><span>nor<b>va</b></span></a>
+      <p>Dashboards web criados, protegidos e mantidos com IA.</p>
+    </div>
+    <div class="foot-col">
+      <p class="mono">Produto</p>
+      <a href="/#demo-ao-vivo">Demo</a>
+      <a href="/#como-funciona">Como funciona</a>
+      <a href="/#governanca">Governança</a>
+      <a href="/docs">Documentação</a>
+    </div>
+    <div class="foot-col">
+      <p class="mono">Contato</p>
+      <a href="mailto:hello@norva.cloud">hello@norva.cloud</a>
+      <a href="https://www.linkedin.com/company/norvadata" target="_blank" rel="noopener">LinkedIn</a>
+      <button type="button" class="link-btn" id="cookiePrefs">Preferências de cookies</button>
+    </div>
+  </div>
+  <div class="rail foot-legal mono">
+    <span>© 2026 Norva, uma empresa do Kystone Group</span>
+    <span>Dados tratados conforme a LGPD</span>
+  </div>
+</footer>
+
+<script src="/docs/docs.js?v=1"></script>
+<script src="/cookie-consent.js?v=1"></script>
+</body>
+</html>

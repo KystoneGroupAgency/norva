@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Revisar e publicar · Docs do Norva Studio</title>
+<meta name="description" content="Como revisar um dashboard em rascunho no Norva Studio, pedir ajustes à IA e publicá-lo no catálogo da empresa." />
+<!-- Documentação para clientes: acessível por link, fora dos buscadores. -->
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#ffffff" />
+<link rel="icon" type="image/png" href="/assets/blue-norva-logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/site.css?v=4" />
+<link rel="stylesheet" href="/docs/docs.css?v=1" />
+<link rel="stylesheet" href="/cookie-consent.css?v=3" />
+</head>
+<body>
+
+<a class="skip" href="#main">Pular para o conteúdo</a>
+
+<header class="nav">
+  <div class="rail nav-in">
+    <span class="logo-docs">
+      <a href="/" class="logo" aria-label="Norva, voltar ao site">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.3 8.2 8.2 2.3-8.2 2.3L12 22.5l-2.3-8.2L1.5 12l8.2-2.3z"/></svg>
+        <span>nor<b>va</b></span>
+      </a>
+      <a href="/docs" class="logo-tag">Docs</a>
+    </span>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="/#como-funciona">Como funciona</a>
+      <a href="/#governanca">Governança</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/docs" aria-current="page">Documentação</a>
+    </nav>
+    <div class="nav-end">
+      <a href="mailto:hello@norva.cloud" class="btn btn-primary btn-sm">Falar com o suporte</a>
+    </div>
+  </div>
+</header>
+
+<div class="rail docs">
+
+<aside class="docs-side" id="docsSide">
+  <noscript><p class="side-help"><a class="link" href="/docs">Ver todas as páginas</a></p></noscript>
+</aside>
+
+<main class="docs-main" id="main">
+  <header class="doc-head">
+    <p class="mono crumb"><a href="/docs">Docs</a><span aria-hidden="true">/</span><span>Criar dashboards</span></p>
+    <h1>Revisar e publicar</h1>
+    <p class="lead">A IA monta, você confere. Nada chega ao catálogo sem passar pela sua revisão.</p>
+    <div class="doc-meta"><span class="role role-analista">Analista</span><span class="role role-admin">Admin</span></div>
+  </header>
+
+  <h2 id="checklist">Checklist de revisão</h2>
+  <p>Antes de publicar, passe por estes pontos no rascunho:</p>
+  <ol class="steps-list">
+    <li>
+      <h3>Os números batem com a fonte</h3>
+      <p>Confira um ou dois indicadores contra a planilha ou o banco. Um total de vendas e uma contagem de pedidos já pegam a maioria dos erros.</p>
+    </li>
+    <li>
+      <h3>Os filtros fazem sentido</h3>
+      <p>Teste cada filtro e cada aba. Veja se todos os gráficos respondem ao filtro como esperado.</p>
+    </li>
+    <li>
+      <h3>Títulos e unidades estão claros</h3>
+      <p>Moeda, porcentagem e período precisam estar evidentes. Quem vai usar o dashboard não conhece os nomes técnicos das colunas.</p>
+    </li>
+    <li>
+      <h3>Nada sensível ficou exposto</h3>
+      <p>Confira se nenhuma informação pessoal aparece para quem não deveria vê-la.</p>
+    </li>
+  </ol>
+
+  <h2 id="ajustes">Pedir ajustes</h2>
+  <p>No painel do agente, ao lado do rascunho, descreva o ajuste em português. A IA aplica no próprio rascunho. <span class="confirm">[CONFIRMAR: nome e posição do painel]</span></p>
+  <p>Exemplos:</p>
+  <ul>
+    <li>“Troque o gráfico de pizza por barras ordenadas do maior para o menor.”</li>
+    <li>“Acrescente um filtro de ano.”</li>
+    <li>“Mostre o ticket médio ao lado do faturamento.”</li>
+  </ul>
+
+  <h2 id="publicar">Publicar</h2>
+  <ol class="steps-list">
+    <li>
+      <h3>Clique em Publicar</h3>
+      <p>No topo do rascunho, clique em <span class="ui">Publicar</span>.</p>
+    </li>
+    <li>
+      <h3>Defina quem vê</h3>
+      <p>Escolha os grupos ou as pessoas com acesso ao dashboard. <span class="confirm">[CONFIRMAR: o acesso é definido na publicação pelo Analista ou depois pelo Admin?]</span></p>
+      <figure class="shot">
+        <div class="shot-frame hatch-sm shot-empty"><b>Print · Publicação e acesso</b><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span></div>
+        <figcaption>Tela de publicação.</figcaption>
+      </figure>
+    </li>
+    <li>
+      <h3>Confirme</h3>
+      <p>O dashboard sai como <code>Publicado · v1</code> e aparece no catálogo de quem tem acesso. A publicação fica registrada na auditoria.</p>
+    </li>
+  </ol>
+
+  <aside class="note">
+    <span class="mono">Nota</span>
+    <p>A segurança por linha vale também no dashboard publicado: cada pessoa vê só as linhas que pode ver, sem que você precise criar uma versão para cada público.</p>
+  </aside>
+
+  <nav class="pager" id="pager" aria-label="Páginas da documentação"></nav>
+  <div class="doc-foot">
+    <span>Encontrou algo desatualizado? Avise em <a class="link" href="mailto:hello@norva.cloud">hello@norva.cloud</a></span>
+  </div>
+</main>
+
+<aside class="docs-toc" id="docsToc" aria-label="Nesta página">
+  <div class="toc-in">
+    <p class="mono">Nesta página</p>
+    <ul></ul>
+  </div>
+</aside>
+
+</div>
+
+<footer class="foot">
+  <div class="rail foot-in">
+    <div class="foot-brand">
+      <a href="/" class="logo" aria-label="Norva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.3 8.2 8.2 2.3-8.2 2.3L12 22.5l-2.3-8.2L1.5 12l8.2-2.3z"/></svg><span>nor<b>va</b></span></a>
+      <p>Dashboards web criados, protegidos e mantidos com IA.</p>
+    </div>
+    <div class="foot-col">
+      <p class="mono">Produto</p>
+      <a href="/#demo-ao-vivo">Demo</a>
+      <a href="/#como-funciona">Como funciona</a>
+      <a href="/#governanca">Governança</a>
+      <a href="/docs">Documentação</a>
+    </div>
+    <div class="foot-col">
+      <p class="mono">Contato</p>
+      <a href="mailto:hello@norva.cloud">hello@norva.cloud</a>
+      <a href="https://www.linkedin.com/company/norvadata" target="_blank" rel="noopener">LinkedIn</a>
+      <button type="button" class="link-btn" id="cookiePrefs">Preferências de cookies</button>
+    </div>
+  </div>
+  <div class="rail foot-legal mono">
+    <span>© 2026 Norva, uma empresa do Kystone Group</span>
+    <span>Dados tratados conforme a LGPD</span>
+  </div>
+</footer>
+
+<script src="/docs/docs.js?v=1"></script>
+<script src="/cookie-consent.js?v=1"></script>
+</body>
+</html>

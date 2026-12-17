@@ -1,6 +1,17 @@
 {
+  "cleanUrls": true,
   "redirects": [
     { "source": "/portal.html", "destination": "/#como-funciona", "permanent": true },
     { "source": "/portal", "destination": "/#como-funciona", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/docs/:path*",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+    },
+    {
+      "source": "/docs",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+    }
   ]
 }

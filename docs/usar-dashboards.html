@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Usar um dashboard · Docs do Norva Studio</title>
+<meta name="description" content="Como abrir dashboards no Norva Studio, usar filtros e abas, entender a segurança por linha e abrir relatórios de Power BI." />
+<!-- Documentação para clientes: acessível por link, fora dos buscadores. -->
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#ffffff" />
+<link rel="icon" type="image/png" href="/assets/blue-norva-logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/site.css?v=4" />
+<link rel="stylesheet" href="/docs/docs.css?v=1" />
+<link rel="stylesheet" href="/cookie-consent.css?v=3" />
+</head>
+<body>
+
+<a class="skip" href="#main">Pular para o conteúdo</a>
+
+<header class="nav">
+  <div class="rail nav-in">
+    <span class="logo-docs">
+      <a href="/" class="logo" aria-label="Norva, voltar ao site">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.3 8.2 8.2 2.3-8.2 2.3L12 22.5l-2.3-8.2L1.5 12l8.2-2.3z"/></svg>
+        <span>nor<b>va</b></span>
+      </a>
+      <a href="/docs" class="logo-tag">Docs</a>
+    </span>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="/#como-funciona">Como funciona</a>
+      <a href="/#governanca">Governança</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/docs" aria-current="page">Documentação</a>
+    </nav>
+    <div class="nav-end">
+      <a href="mailto:hello@norva.cloud" class="btn btn-primary btn-sm">Falar com o suporte</a>
+    </div>
+  </div>
+</header>
+
+<div class="rail docs">
+
+<aside class="docs-side" id="docsSide">
+  <noscript><p class="side-help"><a class="link" href="/docs">Ver todas as páginas</a></p></noscript>
+</aside>
+
+<main class="docs-main" id="main">
+  <header class="doc-head">
+    <p class="mono crumb"><a href="/docs">Docs</a><span aria-hidden="true">/</span><span>Comece aqui</span></p>
+    <h1>Usar um dashboard</h1>
+    <p class="lead">Abra um dashboard, filtre o que importa e entenda por que os seus números podem ser diferentes dos de um colega.</p>
+    <div class="doc-meta"><span class="role role-usuario">Todos os perfis</span></div>
+  </header>
+
+  <h2 id="abrir">Abrir um dashboard</h2>
+  <p>No catálogo, clique no nome do dashboard. Ele abre na mesma janela. <span class="confirm">[CONFIRMAR: os dados são lidos ao abrir ou na última atualização agendada?]</span></p>
+  <p>Cada dashboard mostra no topo o nome e a versão publicada, por exemplo <code>Publicado · v2</code>.</p>
+
+  <h2 id="filtros">Filtros e abas</h2>
+  <p>A maioria dos dashboards tem filtros no topo e pode ter várias abas.</p>
+  <ul>
+    <li><strong>Filtros:</strong> escolha um valor, como uma região ou um período. Todos os indicadores e gráficos da aba se atualizam juntos.</li>
+    <li><strong>Abas:</strong> separam assuntos do mesmo dashboard, como visão geral, produtos e clientes.</li>
+    <li><strong>Gráficos:</strong> passe o mouse sobre barras e linhas para ver o valor exato.</li>
+  </ul>
+  <figure class="shot">
+    <div class="shot-frame hatch-sm shot-empty"><b>Print · Dashboard com filtros e abas</b><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span></div>
+    <figcaption>Filtros no topo e abas logo abaixo do título.</figcaption>
+  </figure>
+  <p><span class="confirm">[CONFIRMAR: os filtros ficam salvos ao sair? existe botão de limpar filtros?]</span></p>
+
+  <h2 id="seus-dados">Por que vejo números diferentes de um colega</h2>
+  <p>O Studio pode aplicar <strong>segurança por linha</strong>: cada pessoa vê só as linhas de dados que tem permissão para ver. Um gerente regional, por exemplo, vê só a região dele, no mesmo dashboard em que a diretoria vê o país inteiro.</p>
+  <p>Isso é configurado pelo Admin da sua empresa. Se achar que está vendo dados de menos ou de mais, avise o Admin.</p>
+
+  <h2 id="power-bi">Relatórios de Power BI</h2>
+  <p>Relatórios de Power BI que a sua empresa já usa aparecem no mesmo catálogo, ao lado dos dashboards web, com o mesmo login e as mesmas regras de acesso.</p>
+  <p>Abra como qualquer outro item do catálogo. Os filtros e a navegação são os do próprio Power BI. <span class="confirm">[CONFIRMAR: o relatório pede login Microsoft separado?]</span></p>
+
+  <h2 id="exportar">Exportar e compartilhar</h2>
+  <p><span class="confirm">[CONFIRMAR: existe exportação para PDF, imagem ou Excel? É possível copiar o link de um dashboard?]</span></p>
+  <p>Ao mandar o link de um dashboard para alguém, a pessoa só consegue abrir se tiver login no Studio e acesso a esse dashboard.</p>
+
+  <h2 id="pedir-mudanca">Pedir uma mudança</h2>
+  <p>Usuários não editam dashboards. Se precisar de um indicador novo, de outro filtro ou encontrar um número estranho, fale com o Analista que criou o dashboard. A mudança é descrita no Studio e sai como uma nova versão.</p>
+  <aside class="note tip">
+    <span class="mono">Dica</span>
+    <p>Quanto mais concreto o pedido, mais rápido sai a mudança. Por exemplo: “quero ver o ticket médio por território, comparando com o trimestre anterior”.</p>
+  </aside>
+
+  <nav class="pager" id="pager" aria-label="Páginas da documentação"></nav>
+  <div class="doc-foot">
+    <span>Encontrou algo desatualizado? Avise em <a class="link" href="mailto:hello@norva.cloud">hello@norva.cloud</a></span>
+  </div>
+</main>
+
+<aside class="docs-toc" id="docsToc" aria-label="Nesta página">
+  <div class="toc-in">
+    <p class="mono">Nesta página</p>
+    <ul></ul>
+  </div>
+</aside>
+
+</div>
+
+<footer class="foot">
+  <div class="rail foot-in">
+    <div class="foot-brand">
+      <a href="/" class="logo" aria-label="Norva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.3 8.2 8.2 2.3-8.2 2.3L12 22.5l-2.3-8.2L1.5 12l8.2-2.3z"/></svg><span>nor<b>va</b></span></a>
+      <p>Dashboards web criados, protegidos e mantidos com IA.</p>
+    </div>
+    <div class="foot-col">
+      <p class="mono">Produto</p>
+      <a href="/#demo-ao-vivo">Demo</a>
+      <a href="/#como-funciona">Como funciona</a>
+      <a href="/#governanca">Governança</a>
+      <a href="/docs">Documentação</a>
+    </div>
+    <div class="foot-col">
+      <p class="mono">Contato</p>
+      <a href="mailto:hello@norva.cloud">hello@norva.cloud</a>
+      <a href="https://www.linkedin.com/company/norvadata" target="_blank" rel="noopener">LinkedIn</a>
+      <button type="button" class="link-btn" id="cookiePrefs">Preferências de cookies</button>
+    </div>
+  </div>
+  <div class="rail foot-legal mono">
+    <span>© 2026 Norva, uma empresa do Kystone Group</span>
+    <span>Dados tratados conforme a LGPD</span>
+  </div>
+</footer>
+
+<script src="/docs/docs.js?v=1"></script>
+<script src="/cookie-consent.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Conectar os dados · Docs do Norva Studio</title>
+<meta name="description" content="Como enviar uma planilha CSV ou Excel ou conectar um banco PostgreSQL ou MySQL para criar um dashboard no Norva Studio." />
+<!-- Documentação para clientes: acessível por link, fora dos buscadores. -->
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#ffffff" />
+<link rel="icon" type="image/png" href="/assets/blue-norva-logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/site.css?v=4" />
+<link rel="stylesheet" href="/docs/docs.css?v=1" />
+<link rel="stylesheet" href="/cookie-consent.css?v=3" />
+</head>
+<body>
+
+<a class="skip" href="#main">Pular para o conteúdo</a>
+
+<header class="nav">
+  <div class="rail nav-in">
+    <span class="logo-docs">
+      <a href="/" class="logo" aria-label="Norva, voltar ao site">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.3 8.2 8.2 2.3-8.2 2.3L12 22.5l-2.3-8.2L1.5 12l8.2-2.3z"/></svg>
+        <span>nor<b>va</b></span>
+      </a>
+      <a href="/docs" class="logo-tag">Docs</a>
+    </span>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="/#como-funciona">Como funciona</a>
+      <a href="/#governanca">Governança</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/docs" aria-current="page">Documentação</a>
+    </nav>
+    <div class="nav-end">
+      <a href="mailto:hello@norva.cloud" class="btn btn-primary btn-sm">Falar com o suporte</a>
+    </div>
+  </div>
+</header>
+
+<div class="rail docs">
+
+<aside class="docs-side" id="docsSide">
+  <noscript><p class="side-help"><a class="link" href="/docs">Ver todas as páginas</a></p></noscript>
+</aside>
+
+<main class="docs-main" id="main">
+  <header class="doc-head">
+    <p class="mono crumb"><a href="/docs">Docs</a><span aria-hidden="true">/</span><span>Criar dashboards</span></p>
+    <h1>Conectar os dados</h1>
+    <p class="lead">Todo dashboard começa por uma fonte de dados. Envie uma planilha ou conecte um banco: o agente lê colunas, tipos e volume em segundos.</p>
+    <div class="doc-meta"><span class="role role-analista">Analista</span><span class="role role-admin">Admin</span></div>
+  </header>
+
+  <h2 id="fontes">Fontes aceitas</h2>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Fonte</th><th>Como entra</th><th>Observações</th></tr></thead>
+      <tbody>
+        <tr><td>CSV</td><td>Envio de arquivo</td><td>Separador vírgula ou ponto e vírgula, codificação UTF-8. <span class="confirm">[CONFIRMAR]</span></td></tr>
+        <tr><td>Excel</td><td>Envio de arquivo</td><td>Arquivos <code>.xlsx</code>. Uma tabela por aba. <span class="confirm">[CONFIRMAR: aceita .xls? lê várias abas?]</span></td></tr>
+        <tr><td>PostgreSQL</td><td>Conexão ao banco</td><td>Tabelas e views.</td></tr>
+        <tr><td>MySQL</td><td>Conexão ao banco</td><td>Tabelas e views.</td></tr>
+        <tr><td>Power BI</td><td>Relatório existente</td><td>Entra no catálogo como relatório pronto, não como fonte para a IA.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Tamanho máximo por arquivo: <span class="confirm">[CONFIRMAR: limite de tamanho e de linhas]</span>. Outras fontes entram no desenho da implantação com o time Norva.</p>
+
+  <h2 id="planilha">Enviar uma planilha</h2>
+  <ol class="steps-list">
+    <li>
+      <h3>Comece um dashboard novo</h3>
+      <p>No menu lateral, clique em <span class="ui">Novo dashboard</span>. <span class="confirm">[CONFIRMAR: nome do botão]</span></p>
+    </li>
+    <li>
+      <h3>Solte o arquivo</h3>
+      <p>Arraste o CSV ou o Excel para a área indicada, ou clique para escolher no computador.</p>
+      <figure class="shot">
+        <div class="shot-frame hatch-sm shot-empty"><b>Print · Envio de arquivo</b><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span></div>
+        <figcaption>Área de envio com o arquivo já lido.</figcaption>
+      </figure>
+    </li>
+    <li>
+      <h3>Confira a leitura</h3>
+      <p>O Studio mostra quantas linhas e colunas encontrou, por exemplo <code>2.823 linhas · 25 colunas</code>. Se o número parecer errado, revise o arquivo antes de seguir.</p>
+    </li>
+  </ol>
+
+  <aside class="note tip">
+    <span class="mono">Dica · prepare a planilha</span>
+    <p>Uma única linha de cabeçalho, sem células mescladas, sem linhas de total no meio dos dados e com datas e valores no mesmo formato em toda a coluna. Nomes de coluna claros ajudam a IA a sugerir indicadores melhores.</p>
+  </aside>
+
+  <h2 id="banco">Conectar um banco de dados</h2>
+  <ol class="steps-list">
+    <li>
+      <h3>Escolha o tipo de banco</h3>
+      <p>Em <span class="ui">Novo dashboard</span>, escolha <span class="ui">PostgreSQL</span> ou <span class="ui">MySQL</span>.</p>
+    </li>
+    <li>
+      <h3>Preencha a conexão</h3>
+      <p>Informe endereço do servidor (host), porta, nome do banco, usuário e senha. Peça esses dados ao time de TI se não tiver.</p>
+    </li>
+    <li>
+      <h3>Teste a conexão</h3>
+      <p>Clique em <span class="ui">Testar conexão</span>. Se falhar, confira os dados e se o servidor aceita conexões do Studio. <span class="confirm">[CONFIRMAR: nome do botão]</span></p>
+    </li>
+    <li>
+      <h3>Escolha a tabela ou view</h3>
+      <p>Selecione de onde o dashboard vai ler. Se os dados estiverem espalhados em várias tabelas, prefira pedir ao TI uma view que já junte tudo.</p>
+    </li>
+  </ol>
+
+  <aside class="note warn">
+    <span class="mono">Atenção</span>
+    <p>Use um usuário de banco <strong>somente leitura</strong>, com acesso apenas às tabelas necessárias. Se o banco tiver firewall, o TI precisa liberar os endereços IP do Studio. <span class="confirm">[CONFIRMAR: lista de IPs e exigência de SSL]</span></p>
+  </aside>
+
+  <h2 id="depois">O que acontece depois</h2>
+  <p>O agente lê o nome, o tipo e o volume de cada coluna e monta um resumo. Antes de qualquer coisa ir para a IA, você escolhe o que ela pode ver. Esse é o próximo passo.</p>
+
+  <h2 id="atualizacao">Atualização dos dados</h2>
+  <p><span class="confirm">[CONFIRMAR: como os dados se atualizam]</span></p>
+  <ul>
+    <li><strong>Planilhas:</strong> para atualizar, envie um arquivo novo com as mesmas colunas. <span class="confirm">[CONFIRMAR]</span></li>
+    <li><strong>Bancos:</strong> o dashboard lê os dados do banco conforme a frequência combinada na implantação. <span class="confirm">[CONFIRMAR]</span></li>
+  </ul>
+
+  <nav class="pager" id="pager" aria-label="Páginas da documentação"></nav>
+  <div class="doc-foot">
+    <span>Encontrou algo desatualizado? Avise em <a class="link" href="mailto:hello@norva.cloud">hello@norva.cloud</a></span>
+  </div>
+</main>
+
+<aside class="docs-toc" id="docsToc" aria-label="Nesta página">
+  <div class="toc-in">
+    <p class="mono">Nesta página</p>
+    <ul></ul>
+  </div>
+</aside>
+
+</div>
+
+<footer class="foot">
+  <div class="rail foot-in">
+    <div class="foot-brand">
+      <a href="/" class="logo" aria-label="Norva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.3 8.2 8.2 2.3-8.2 2.3L12 22.5l-2.3-8.2L1.5 12l8.2-2.3z"/></svg><span>nor<b>va</b></span></a>
+      <p>Dashboards web criados, protegidos e mantidos com IA.</p>
+    </div>
+    <div class="foot-col">
+      <p class="mono">Produto</p>
+      <a href="/#demo-ao-vivo">Demo</a>
+      <a href="/#como-funciona">Como funciona</a>
+      <a href="/#governanca">Governança</a>
+      <a href="/docs">Documentação</a>
+    </div>
+    <div class="foot-col">
+      <p class="mono">Contato</p>
+      <a href="mailto:hello@norva.cloud">hello@norva.cloud</a>
+      <a href="https://www.linkedin.com/company/norvadata" target="_blank" rel="noopener">LinkedIn</a>
+      <button type="button" class="link-btn" id="cookiePrefs">Preferências de cookies</button>
+    </div>
+  </div>
+  <div class="rail foot-legal mono">
+    <span>© 2026 Norva, uma empresa do Kystone Group</span>
+    <span>Dados tratados conforme a LGPD</span>
+  </div>
+</footer>
+
+<script src="/docs/docs.js?v=1"></script>
+<script src="/cookie-consent.js?v=1"></script>
+</body>
+</html>

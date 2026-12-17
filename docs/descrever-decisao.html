@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Descrever a decisão · Docs do Norva Studio</title>
+<meta name="description" content="Como escrever um bom pedido para a IA do Norva Studio, usar as sugestões e gerar o dashboard em rascunho." />
+<!-- Documentação para clientes: acessível por link, fora dos buscadores. -->
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#ffffff" />
+<link rel="icon" type="image/png" href="/assets/blue-norva-logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/site.css?v=4" />
+<link rel="stylesheet" href="/docs/docs.css?v=1" />
+<link rel="stylesheet" href="/cookie-consent.css?v=3" />
+</head>
+<body>
+
+<a class="skip" href="#main">Pular para o conteúdo</a>
+
+<header class="nav">
+  <div class="rail nav-in">
+    <span class="logo-docs">
+      <a href="/" class="logo" aria-label="Norva, voltar ao site">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.3 8.2 8.2 2.3-8.2 2.3L12 22.5l-2.3-8.2L1.5 12l8.2-2.3z"/></svg>
+        <span>nor<b>va</b></span>
+      </a>
+      <a href="/docs" class="logo-tag">Docs</a>
+    </span>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="/#como-funciona">Como funciona</a>
+      <a href="/#governanca">Governança</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/docs" aria-current="page">Documentação</a>
+    </nav>
+    <div class="nav-end">
+      <a href="mailto:hello@norva.cloud" class="btn btn-primary btn-sm">Falar com o suporte</a>
+    </div>
+  </div>
+</header>
+
+<div class="rail docs">
+
+<aside class="docs-side" id="docsSide">
+  <noscript><p class="side-help"><a class="link" href="/docs">Ver todas as páginas</a></p></noscript>
+</aside>
+
+<main class="docs-main" id="main">
+  <header class="doc-head">
+    <p class="mono crumb"><a href="/docs">Docs</a><span aria-hidden="true">/</span><span>Criar dashboards</span></p>
+    <h1>Descrever a decisão</h1>
+    <p class="lead">Em uma ou duas frases, diga que decisão o dashboard vai ajudar a tomar. A IA sugere indicadores e gráficos a partir das suas próprias colunas.</p>
+    <div class="doc-meta"><span class="role role-analista">Analista</span><span class="role role-admin">Admin</span></div>
+  </header>
+
+  <h2 id="como-escrever">Como escrever o pedido</h2>
+  <p>Descreva a <strong>decisão</strong>, não o gráfico. Quando a IA entende o que você quer decidir, ela escolhe os indicadores, os cortes e os gráficos certos.</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Em vez de</th><th>Escreva</th></tr></thead>
+      <tbody>
+        <tr><td>Gráficos de vendas</td><td>Quero saber quais linhas de produto puxam o faturamento em cada território, para decidir onde investir no próximo trimestre.</td></tr>
+        <tr><td>Dashboard de pedidos</td><td>Preciso acompanhar pedidos por tamanho de negócio e ver se os grandes estão caindo mês a mês.</td></tr>
+        <tr><td>Análise de clientes</td><td>Quero comparar o ticket médio por território e achar onde ele está abaixo da média.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Bons pedidos costumam dizer:</p>
+  <ul>
+    <li><strong>o que decidir:</strong> investir, cortar, cobrar, priorizar;</li>
+    <li><strong>o que comparar:</strong> territórios, produtos, períodos, vendedores;</li>
+    <li><strong>o período:</strong> mês a mês, trimestre contra trimestre, ano contra ano.</li>
+  </ul>
+
+  <h2 id="sugestoes">Use as sugestões</h2>
+  <p>Depois de ler suas colunas, a IA sugere pedidos prontos, como <span class="ui">+ Comparar SALES por PRODUCTLINE</span> ou <span class="ui">+ Melhor e pior território</span>. Clique em uma sugestão para acrescentá-la ao pedido.</p>
+  <figure class="shot">
+    <div class="shot-frame hatch-sm shot-empty"><b>Print · Campo do pedido com sugestões</b><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span></div>
+    <figcaption>As sugestões usam os nomes das suas colunas.</figcaption>
+  </figure>
+
+  <h2 id="gerar">Gerar o dashboard</h2>
+  <ol class="steps-list">
+    <li>
+      <h3>Envie o pedido</h3>
+      <p>Clique em <span class="ui">Gerar dashboard</span>. <span class="confirm">[CONFIRMAR: nome do botão]</span></p>
+    </li>
+    <li>
+      <h3>Acompanhe a montagem</h3>
+      <p>O agente mostra cada etapa: lê o resumo, escolhe os indicadores, monta os gráficos e os filtros. Leva poucos minutos. <span class="confirm">[CONFIRMAR: tempo médio]</span></p>
+    </li>
+    <li>
+      <h3>Abra o rascunho</h3>
+      <p>O dashboard nasce como <strong>rascunho</strong>. Ninguém além de você e de outros Analistas e Admins o vê até ser publicado. <span class="confirm">[CONFIRMAR: quem vê rascunhos]</span></p>
+    </li>
+  </ol>
+
+  <figure class="yt" data-yt="" data-title="Do pedido ao rascunho" data-len="2:00">
+    <div class="yt-frame hatch-sm shot-empty"><b>Vídeo · Do pedido ao rascunho</b><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span></div>
+    <figcaption>Um pedido real virando dashboard em rascunho.</figcaption>
+  </figure>
+
+  <aside class="note tip">
+    <span class="mono">Dica</span>
+    <p>Não precisa acertar de primeira. No rascunho você pede ajustes em português, quantas vezes quiser, antes de publicar.</p>
+  </aside>
+
+  <nav class="pager" id="pager" aria-label="Páginas da documentação"></nav>
+  <div class="doc-foot">
+    <span>Encontrou algo desatualizado? Avise em <a class="link" href="mailto:hello@norva.cloud">hello@norva.cloud</a></span>
+  </div>
+</main>
+
+<aside class="docs-toc" id="docsToc" aria-label="Nesta página">
+  <div class="toc-in">
+    <p class="mono">Nesta página</p>
+    <ul></ul>
+  </div>
+</aside>
+
+</div>
+
+<footer class="foot">
+  <div class="rail foot-in">
+    <div class="foot-brand">
+      <a href="/" class="logo" aria-label="Norva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.3 8.2 8.2 2.3-8.2 2.3L12 22.5l-2.3-8.2L1.5 12l8.2-2.3z"/></svg><span>nor<b>va</b></span></a>
+      <p>Dashboards web criados, protegidos e mantidos com IA.</p>
+    </div>
+    <div class="foot-col">
+      <p class="mono">Produto</p>
+      <a href="/#demo-ao-vivo">Demo</a>
+      <a href="/#como-funciona">Como funciona</a>
+      <a href="/#governanca">Governança</a>
+      <a href="/docs">Documentação</a>
+    </div>
+    <div class="foot-col">
+      <p class="mono">Contato</p>
+      <a href="mailto:hello@norva.cloud">hello@norva.cloud</a>
+      <a href="https://www.linkedin.com/company/norvadata" target="_blank" rel="noopener">LinkedIn</a>
+      <button type="button" class="link-btn" id="cookiePrefs">Preferências de cookies</button>
+    </div>
+  </div>
+  <div class="rail foot-legal mono">
+    <span>© 2026 Norva, uma empresa do Kystone Group</span>
+    <span>Dados tratados conforme a LGPD</span>
+  </div>
+</footer>
+
+<script src="/docs/docs.js?v=1"></script>
+<script src="/cookie-consent.js?v=1"></script>
+</body>
+</html>

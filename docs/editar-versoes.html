@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Editar e restaurar versões · Docs do Norva Studio</title>
+<meta name="description" content="Como mudar um dashboard publicado no Norva Studio, consultar o histórico de versões e restaurar uma versão anterior." />
+<!-- Documentação para clientes: acessível por link, fora dos buscadores. -->
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#ffffff" />
+<link rel="icon" type="image/png" href="/assets/blue-norva-logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/site.css?v=4" />
+<link rel="stylesheet" href="/docs/docs.css?v=1" />
+<link rel="stylesheet" href="/cookie-consent.css?v=3" />
+</head>
+<body>
+
+<a class="skip" href="#main">Pular para o conteúdo</a>
+
+<header class="nav">
+  <div class="rail nav-in">
+    <span class="logo-docs">
+      <a href="/" class="logo" aria-label="Norva, voltar ao site">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.3 8.2 8.2 2.3-8.2 2.3L12 22.5l-2.3-8.2L1.5 12l8.2-2.3z"/></svg>
+        <span>nor<b>va</b></span>
+      </a>
+      <a href="/docs" class="logo-tag">Docs</a>
+    </span>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="/#como-funciona">Como funciona</a>
+      <a href="/#governanca">Governança</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/docs" aria-current="page">Documentação</a>
+    </nav>
+    <div class="nav-end">
+      <a href="mailto:hello@norva.cloud" class="btn btn-primary btn-sm">Falar com o suporte</a>
+    </div>
+  </div>
+</header>
+
+<div class="rail docs">
+
+<aside class="docs-side" id="docsSide">
+  <noscript><p class="side-help"><a class="link" href="/docs">Ver todas as páginas</a></p></noscript>
+</aside>
+
+<main class="docs-main" id="main">
+  <header class="doc-head">
+    <p class="mono crumb"><a href="/docs">Docs</a><span aria-hidden="true">/</span><span>Criar dashboards</span></p>
+    <h1>Editar e restaurar versões</h1>
+    <p class="lead">Mudar é pedir. Voltar é um clique. Toda versão fica registrada e pode ser restaurada.</p>
+    <div class="doc-meta"><span class="role role-analista">Analista</span><span class="role role-admin">Admin</span></div>
+  </header>
+
+  <h2 id="mudar">Mudar um dashboard publicado</h2>
+  <ol class="steps-list">
+    <li>
+      <h3>Abra o dashboard e clique em Editar</h3>
+      <p>O Studio cria um rascunho a partir da versão publicada. <span class="confirm">[CONFIRMAR: nome do botão]</span></p>
+    </li>
+    <li>
+      <h3>Descreva a mudança</h3>
+      <p>Em português, como no primeiro pedido: “acrescente uma aba de clientes com os 20 maiores por faturamento”.</p>
+    </li>
+    <li>
+      <h3>Revise e publique</h3>
+      <p>Siga o <a href="/docs/revisar-publicar#checklist">checklist de revisão</a> e publique. O dashboard passa para a próxima versão, por exemplo <code>v2</code>.</p>
+    </li>
+  </ol>
+  <aside class="note">
+    <span class="mono">Nota</span>
+    <p>Enquanto você edita, a versão publicada continua no ar. Quem usa o dashboard só vê a mudança depois que você publicar.</p>
+  </aside>
+
+  <h2 id="historico">Histórico de versões</h2>
+  <p>Cada dashboard tem um histórico com todas as versões publicadas: número, quem publicou, quando e o pedido que gerou a mudança. <span class="confirm">[CONFIRMAR: onde fica o histórico e o que ele mostra]</span></p>
+  <figure class="shot">
+    <div class="shot-frame hatch-sm shot-empty"><b>Print · Histórico de versões</b><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span></div>
+    <figcaption>Histórico de versões de um dashboard.</figcaption>
+  </figure>
+
+  <h2 id="restaurar">Restaurar uma versão</h2>
+  <ol class="steps-list">
+    <li>
+      <h3>Escolha a versão</h3>
+      <p>No histórico, encontre a versão que quer trazer de volta.</p>
+    </li>
+    <li>
+      <h3>Clique em Restaurar</h3>
+      <p>A versão escolhida é publicada de novo como uma versão nova. Se você restaurar a <code>v1</code> estando na <code>v3</code>, nasce a <code>v4</code> com o conteúdo da <code>v1</code>. Nada se perde. <span class="confirm">[CONFIRMAR: restaurar publica direto ou cria rascunho?]</span></p>
+    </li>
+  </ol>
+
+  <h2 id="auditoria">Auditoria</h2>
+  <p>Criação, edição, publicação e restauração ficam registradas na auditoria do Studio, com usuário e horário. O Admin da sua empresa consulta esse registro.</p>
+
+  <h2 id="despublicar">Despublicar ou excluir</h2>
+  <p><span class="confirm">[CONFIRMAR: é possível despublicar ou excluir um dashboard? quem pode?]</span></p>
+
+  <nav class="pager" id="pager" aria-label="Páginas da documentação"></nav>
+  <div class="doc-foot">
+    <span>Encontrou algo desatualizado? Avise em <a class="link" href="mailto:hello@norva.cloud">hello@norva.cloud</a></span>
+  </div>
+</main>
+
+<aside class="docs-toc" id="docsToc" aria-label="Nesta página">
+  <div class="toc-in">
+    <p class="mono">Nesta página</p>
+    <ul></ul>
+  </div>
+</aside>
+
+</div>
+
+<footer class="foot">
+  <div class="rail foot-in">
+    <div class="foot-brand">
+      <a href="/" class="logo" aria-label="Norva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.3 8.2 8.2 2.3-8.2 2.3L12 22.5l-2.3-8.2L1.5 12l8.2-2.3z"/></svg><span>nor<b>va</b></span></a>
+      <p>Dashboards web criados, protegidos e mantidos com IA.</p>
+    </div>
+    <div class="foot-col">
+      <p class="mono">Produto</p>
+      <a href="/#demo-ao-vivo">Demo</a>
+      <a href="/#como-funciona">Como funciona</a>
+      <a href="/#governanca">Governança</a>
+      <a href="/docs">Documentação</a>
+    </div>
+    <div class="foot-col">
+      <p class="mono">Contato</p>
+      <a href="mailto:hello@norva.cloud">hello@norva.cloud</a>
+      <a href="https://www.linkedin.com/company/norvadata" target="_blank" rel="noopener">LinkedIn</a>
+      <button type="button" class="link-btn" id="cookiePrefs">Preferências de cookies</button>
+    </div>
+  </div>
+  <div class="rail foot-legal mono">
+    <span>© 2026 Norva, uma empresa do Kystone Group</span>
+    <span>Dados tratados conforme a LGPD</span>
+  </div>
+</footer>
+
+<script src="/docs/docs.js?v=1"></script>
+<script src="/cookie-consent.js?v=1"></script>
+</body>
+</html>

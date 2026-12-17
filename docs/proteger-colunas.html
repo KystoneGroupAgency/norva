@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Proteger colunas · Docs do Norva Studio</title>
+<meta name="description" content="O que a IA do Norva Studio pode ver dos seus dados e como marcar colunas pessoais ou sigilosas antes de criar um dashboard." />
+<!-- Documentação para clientes: acessível por link, fora dos buscadores. -->
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#ffffff" />
+<link rel="icon" type="image/png" href="/assets/blue-norva-logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/site.css?v=4" />
+<link rel="stylesheet" href="/docs/docs.css?v=1" />
+<link rel="stylesheet" href="/cookie-consent.css?v=3" />
+</head>
+<body>
+
+<a class="skip" href="#main">Pular para o conteúdo</a>
+
+<header class="nav">
+  <div class="rail nav-in">
+    <span class="logo-docs">
+      <a href="/" class="logo" aria-label="Norva, voltar ao site">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.3 8.2 8.2 2.3-8.2 2.3L12 22.5l-2.3-8.2L1.5 12l8.2-2.3z"/></svg>
+        <span>nor<b>va</b></span>
+      </a>
+      <a href="/docs" class="logo-tag">Docs</a>
+    </span>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="/#como-funciona">Como funciona</a>
+      <a href="/#governanca">Governança</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/docs" aria-current="page">Documentação</a>
+    </nav>
+    <div class="nav-end">
+      <a href="mailto:hello@norva.cloud" class="btn btn-primary btn-sm">Falar com o suporte</a>
+    </div>
+  </div>
+</header>
+
+<div class="rail docs">
+
+<aside class="docs-side" id="docsSide">
+  <noscript><p class="side-help"><a class="link" href="/docs">Ver todas as páginas</a></p></noscript>
+</aside>
+
+<main class="docs-main" id="main">
+  <header class="doc-head">
+    <p class="mono crumb"><a href="/docs">Docs</a><span aria-hidden="true">/</span><span>Criar dashboards</span></p>
+    <h1>Proteger colunas</h1>
+    <p class="lead">A IA vê o resumo, nunca as linhas. E das colunas que você protege, vê só o nome e o tipo.</p>
+    <div class="doc-meta"><span class="role role-analista">Analista</span><span class="role role-admin">Admin</span></div>
+  </header>
+
+  <h2 id="o-que-a-ia-ve">O que a IA vê</h2>
+  <p>Para sugerir indicadores e montar o dashboard, a IA trabalha com um <strong>resumo de cada coluna</strong>, e não com as linhas da sua tabela.</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Coluna</th><th>A IA recebe</th></tr></thead>
+      <tbody>
+        <tr><td>Comum</td><td>Nome, tipo e um resumo estatístico, como quantidade de valores, mínimo e máximo. <span class="confirm">[CONFIRMAR: o que entra no resumo]</span></td></tr>
+        <tr><td>Protegida</td><td>Só o nome e o tipo. Nenhum valor.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="marcar">Marcar colunas protegidas</h2>
+  <ol class="steps-list">
+    <li>
+      <h3>Abra a etapa de privacidade</h3>
+      <p>Logo depois de conectar os dados, o Studio pergunta <span class="ui">O que a IA pode ver?</span> e lista todas as colunas.</p>
+    </li>
+    <li>
+      <h3>Clique nas colunas sensíveis</h3>
+      <p>Cada coluna clicada ganha um cadeado. Em uma base de vendas, por exemplo, você protegeria <code>CUSTOMERNAME</code>, <code>PHONE</code> e <code>ADDRESSLINE1</code>, e deixaria livres <code>SALES</code>, <code>PRODUCTLINE</code> e <code>TERRITORY</code>.</p>
+      <figure class="shot">
+        <div class="shot-frame hatch-sm shot-empty"><b>Print · Seleção de colunas protegidas</b><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span></div>
+        <figcaption>Colunas com cadeado não têm valores enviados à IA.</figcaption>
+      </figure>
+    </li>
+    <li>
+      <h3>Confirme e siga</h3>
+      <p>Clique em <span class="ui">Continuar</span>. <span class="confirm">[CONFIRMAR: nome do botão]</span> Dá para voltar e mudar essa escolha antes de gerar o dashboard. <span class="confirm">[CONFIRMAR: e depois de publicado?]</span></p>
+    </li>
+  </ol>
+
+  <h2 id="o-que-proteger">O que proteger</h2>
+  <p>Na dúvida, proteja. Uma coluna protegida ainda pode aparecer no dashboard; ela só não é lida pela IA.</p>
+  <ul>
+    <li><strong>Dados pessoais:</strong> nome, CPF, RG, e-mail, telefone, endereço, data de nascimento.</li>
+    <li><strong>Dados pessoais sensíveis:</strong> saúde, origem racial ou étnica, religião, biometria, filiação sindical.</li>
+    <li><strong>Sigilo do negócio:</strong> salários, margem por cliente, condições comerciais, contratos.</li>
+  </ul>
+
+  <h2 id="o-que-muda">O que muda no dashboard</h2>
+  <p>Proteger uma coluna limita o que a <strong>IA</strong> vê. Não limita o que as <strong>pessoas</strong> veem no dashboard publicado. <span class="confirm">[CONFIRMAR: comportamento da coluna protegida no dashboard]</span></p>
+  <p>Para controlar o que cada pessoa vê, o Admin usa permissões por dashboard e segurança por linha.</p>
+
+  <aside class="note">
+    <span class="mono">LGPD</span>
+    <p>O tratamento dos dados no Studio segue a LGPD. Proteger colunas pessoais é parte da boa prática de minimização: a IA recebe só o necessário para montar o dashboard.</p>
+  </aside>
+
+  <nav class="pager" id="pager" aria-label="Páginas da documentação"></nav>
+  <div class="doc-foot">
+    <span>Encontrou algo desatualizado? Avise em <a class="link" href="mailto:hello@norva.cloud">hello@norva.cloud</a></span>
+  </div>
+</main>
+
+<aside class="docs-toc" id="docsToc" aria-label="Nesta página">
+  <div class="toc-in">
+    <p class="mono">Nesta página</p>
+    <ul></ul>
+  </div>
+</aside>
+
+</div>
+
+<footer class="foot">
+  <div class="rail foot-in">
+    <div class="foot-brand">
+      <a href="/" class="logo" aria-label="Norva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.3 8.2 8.2 2.3-8.2 2.3L12 22.5l-2.3-8.2L1.5 12l8.2-2.3z"/></svg><span>nor<b>va</b></span></a>
+      <p>Dashboards web criados, protegidos e mantidos com IA.</p>
+    </div>
+    <div class="foot-col">
+      <p class="mono">Produto</p>
+      <a href="/#demo-ao-vivo">Demo</a>
+      <a href="/#como-funciona">Como funciona</a>
+      <a href="/#governanca">Governança</a>
+      <a href="/docs">Documentação</a>
+    </div>
+    <div class="foot-col">
+      <p class="mono">Contato</p>
+      <a href="mailto:hello@norva.cloud">hello@norva.cloud</a>
+      <a href="https://www.linkedin.com/company/norvadata" target="_blank" rel="noopener">LinkedIn</a>
+      <button type="button" class="link-btn" id="cookiePrefs">Preferências de cookies</button>
+    </div>
+  </div>
+  <div class="rail foot-legal mono">
+    <span>© 2026 Norva, uma empresa do Kystone Group</span>
+    <span>Dados tratados conforme a LGPD</span>
+  </div>
+</footer>
+
+<script src="/docs/docs.js?v=1"></script>
+<script src="/cookie-consent.js?v=1"></script>
+</body>
+</html>
