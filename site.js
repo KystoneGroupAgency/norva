@@ -1,5 +1,5 @@
 /* ============================================================
-   NORVA — Intelligence Portal
+   NORVA — Studio
    1. i18n (+ decoding transition)   6. Privacy columns
    2. Reveal on scroll               7. Row-level security
    3. Halftone north star            8. Audit log, versions, brand
@@ -28,7 +28,7 @@
     "skip": "Skip to content",
     "nav.demo": "Demo", "nav.how": "How it works", "nav.gov": "Governance", "nav.pulse": "Example",
     "cta.demo": "Book a demo", "cta.demo2": "Book a demo", "cta.try": "Try the live demo",
-    "hero.tag": "Norva Intelligence Portal",
+    "hero.tag": "Norva Studio",
     "hero.title": "Dashboards ready in minutes.",
     "hero.sub": "Describe the decision in plain language. The AI connects your data, protects what's sensitive and publishes a governed web dashboard to your company portal.",
     "hero.sources": "Connects to",
@@ -773,7 +773,7 @@
               { name: "email", value: data.get("email") || "" },
               { name: "company", value: data.get("company") || "" },
               { name: "servico", value: data.get("servico") || "" },
-              { name: "mensagem", value: "[Demo Intelligence Portal] " + (data.get("mensagem") || "") }
+              { name: "mensagem", value: "[Demo Norva Studio] " + (data.get("mensagem") || "") }
             ],
             legalConsentOptions: { consent: { consentToProcess: true, text: "I agree that Norva may contact me about this request." } }
           })
